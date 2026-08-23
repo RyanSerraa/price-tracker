@@ -1,0 +1,5 @@
+rootProject.name = 'price-tracker'
+
+include 'core'
+include 'price-tracker-api'
+include 'price-tracker-jobs'
